@@ -1,0 +1,10 @@
+[submodule "worktrees/Isabelle2026-dynamic_dispatcher"]
+	path = worktrees/Isabelle2026-dynamic_dispatcher
+	url = https://github.com/xqyww123/isabelle-patched.git
+	branch = Isabelle2026/dynamic_dispatcher
+	base = Isabelle2026/pristine
+	ignore = all
+[submodule "worktrees/Isabelle2026-dynamic_dispatcher-stock"]
+	path = worktrees/Isabelle2026-dynamic_dispatcher-stock
+	url = https://github.com/xqyww123/isabelle-patched.git
+	ignore = all

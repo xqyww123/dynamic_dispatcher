@@ -1,0 +1,4 @@
+src/Pure/ML/dynamic_dispatcher.ML DYNAMIC_DISPATCHER val provide
+src/Pure/ML/dynamic_dispatcher.ML DYNAMIC_DISPATCHER val setup_client
+src/Pure/ML/dynamic_dispatcher.ML DYNAMIC_DISPATCHER val make_inject
+src/Pure/ML/dynamic_dispatcher.ML DYNAMIC_DISPATCHER val request

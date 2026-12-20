@@ -1,0 +1,9 @@
+session Dynamic_Dispatcher_Base in Base = Pure +
+  description "Save a pending client, a provider and their first connection."
+  theories
+    Dispatcher_Connected
+
+session Dynamic_Dispatcher_Test in Test = Dynamic_Dispatcher_Base +
+  description "Reconnect in reverse order after heap reload, then merge both paths."
+  theories
+    Dispatcher_Test
