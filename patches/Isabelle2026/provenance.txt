@@ -1,6 +1,6 @@
 feature: Isabelle2026/dynamic_dispatcher
-release_tag: Isabelle2026/dynamic_dispatcher/1
-commit: e865231ca0b0f1f7dbc03a764b6fc24bd5e7d64a
-base_tag: Isabelle2026/pristine/096842708b28
-base_commit: 7d475f7eb114856c35fe83f89d86afa97317f239
+release_tag: Isabelle2026/dynamic_dispatcher/2
+commit: 1e06ece1b1754d21fe3693c8b5337e718e6eb8c5
+base_tag: Isabelle2026/bicompose_rename_fix/2
+base_commit: 915ed765e79cb30c0803fd786e852271d168b042
 build_string_prefix: Isabelle2026
